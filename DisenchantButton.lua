@@ -74,9 +74,11 @@ hooksecurefunc(GameTooltip, "SetBagItem", function(tooltip, bag, slot)
     end
 end)
 
+-- The button sits over the item, which hides the tooltip: keep the target then,
+-- or the button hides and shows again in a loop.
 GameTooltip:HookScript("OnHide", function()
+    if button:IsShown() then return end
     target = nil
-    HideButton()
 end)
 
 button:SetScript("OnLeave", function()
