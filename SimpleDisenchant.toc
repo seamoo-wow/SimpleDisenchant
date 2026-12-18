@@ -1,9 +1,9 @@
 ## Interface: 16001
-## Title: Disenchant Button
+## Title: Simple Disenchant
 ## Notes: Hold Alt and hover a bag item to get a Disenchant button on it. Click it to disenchant the item.
 ## Author: Seamoo
 ## Version: 1.0.0
 ## X-License: GPL-3.0-or-later
 ## IconTexture: Interface\Icons\INV_Enchant_Disenchant
 
-DisenchantButton.lua
+SimpleDisenchant.lua

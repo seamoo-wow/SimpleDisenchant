@@ -1,4 +1,4 @@
--- Disenchant Button
+-- Simple Disenchant
 -- Hold Alt and hover a bag item to put a Disenchant button on it. Clicking the
 -- button disenchants the item. Only shown when the character knows Disenchant.
 
@@ -11,7 +11,7 @@ local MIN_QUALITY, MAX_QUALITY = 2, 4 -- uncommon to epic
 
 local target
 
-local button = CreateFrame("Button", "DisenchantButtonFrame", UIParent, "SecureActionButtonTemplate")
+local button = CreateFrame("Button", "SimpleDisenchantFrame", UIParent, "SecureActionButtonTemplate")
 button:SetFrameStrata("TOOLTIP")
 button:RegisterForClicks("AnyUp", "AnyDown")
 button:Hide()
