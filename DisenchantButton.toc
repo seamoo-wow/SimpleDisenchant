@@ -4,5 +4,6 @@
 ## Author: Seamoo
 ## Version: 1.0.0
 ## X-License: GPL-3.0-or-later
+## IconTexture: Interface\Icons\INV_Enchant_Disenchant
 
 DisenchantButton.lua
